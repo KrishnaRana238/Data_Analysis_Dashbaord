@@ -1,0 +1,7 @@
+roll_number,full_name,class_name,section,subject,exam_month,exam_date,marks_obtained,max_marks,attendance_percentage,gender,admission_year
+101,Aarav Sharma,10,A,Mathematics,March 2024,2024-03-18,88,100,95,Male,2021
+101,Aarav Sharma,10,A,Science,March 2024,2024-03-18,83,100,95,Male,2021
+102,Diya Mehta,10,A,Mathematics,April 2024,2024-04-16,92,100,97,Female,2021
+102,Diya Mehta,10,A,English,April 2024,2024-04-16,89,100,97,Female,2021
+103,Rohan Verma,10,B,Science,May 2024,2024-05-20,76,100,88,Male,2021
+103,Rohan Verma,10,B,Computer,May 2024,2024-05-20,81,100,88,Male,2021

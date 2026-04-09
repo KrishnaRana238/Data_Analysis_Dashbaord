@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block title %}Upload Results | Student Result Analysis{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <div>
+        <p class="eyebrow">Import data</p>
+        <h1>Upload student result CSV</h1>
+        <p class="hero-copy">Expected columns: roll_number, full_name, class_name, section, subject, exam_month, exam_date, marks_obtained, max_marks, attendance_percentage, gender, admission_year</p>
+    </div>
+</section>
+
+<section class="upload-panel">
+    <form method="post" enctype="multipart/form-data" class="upload-form">
+        {% csrf_token %}
+        {{ form.non_field_errors }}
+        <label for="{{ form.csv_file.id_for_label }}">Result CSV file</label>
+        {{ form.csv_file }}
+        {% if form.csv_file.errors %}
+            <div class="form-error">{{ form.csv_file.errors }}</div>
+        {% endif %}
+        <button type="submit">Upload and process</button>
+    </form>
+
+    <div class="sample-card">
+        <h2>Sample row</h2>
+        <code>101,Aarav Sharma,10,A,Mathematics,March 2024,2024-03-18,88,100,95,Male,2021</code>
+    </div>
+</section>
+{% endblock %}
